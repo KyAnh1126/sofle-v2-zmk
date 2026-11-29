@@ -1,9 +1,9 @@
 layout: {zmk_keyboard: sofle}
 layers:
-  default: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', BSPC, TAB, Q, W, E, R, T, Y, U, I, O, P, DELETE, CLCK, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT,
-    Z, X, C, V, B, MUTE, '', N, M, ',', ., /, RSHFT, mouse, LALT, LGUI, lower, SPACE, SPACE, lower, raise, adjust, LCTRL]
-  lower:
-  - \
+  base: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', BSPC, TAB, Q, W, E, R, T, Y, U, I, O, P, DELETE, CLCK, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT,
+    Z, X, C, V, B, MUTE, '', N, M, ',', ., /, RSHFT, mouse, LALT, LGUI, code, SPACE, SPACE, code, winnav, altnav, LCTRL]
+  code:
+  - '~'
   - F1
   - F2
   - F3
@@ -38,7 +38,7 @@ layers:
   - UP
   - RIGHT
   - ''
-  - \
+  - ''
   - ''
   - ''
   - ''
@@ -63,13 +63,13 @@ layers:
   - ''
   - ''
   - ''
-  raise:
+  winnav:
   - {t: ▽, type: trans}
   - ''
   - ''
   - ''
-  - '-'
-  - '='
+  - ''
+  - ''
   - ''
   - ''
   - ''
@@ -87,17 +87,17 @@ layers:
   - ''
   - ''
   - ''
-  - \
+  - ''
   - ''
   - Gui+1
   - Gui+2
   - Gui+3
   - Gui+4
   - Gui+5
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
+  - ''
+  - ''
+  - ''
+  - ''
   - ''
   - ''
   - CLCK
@@ -124,7 +124,7 @@ layers:
   - {type: held}
   - ''
   - ''
-  adjust:
+  altnav:
   - BT CLR
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
@@ -249,4 +249,28 @@ layers:
 combos:
 - p: [25, 26]
   k: Gui+6
-  l: [raise]
+  l: [winnav]
+- p: [26, 27]
+  k: Gui+7
+  l: [winnav]
+- p: [27, 28]
+  k: Gui+8
+  l: [winnav]
+- p: [28, 29]
+  k: Gui+9
+  l: [winnav]
+- p: [25, 26]
+  k: Alt+6
+  l: [altnav]
+- p: [26, 27]
+  k: Alt+7
+  l: [altnav]
+- p: [27, 28]
+  k: Alt+8
+  l: [altnav]
+- p: [28, 29]
+  k: Alt+9
+  l: [altnav]
+- p: [34, 35]
+  k: ENTER
+  l: [base]
