@@ -3,7 +3,7 @@ layers:
   base: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', BSPC, TAB, Q, W, E, R, T, Y, U, I, O, P, DELETE, CLCK, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT,
     Z, X, C, V, B, MUTE, '', N, M, ',', ., /, RSHFT, mouse, LALT, LGUI, code, SPACE, SPACE, code, winnav, altnav, LCTRL]
   code:
-  - '~'
+  - '`'
   - F1
   - F2
   - F3
@@ -28,23 +28,23 @@ layers:
   - '0'
   - F12
   - ''
-  - '-'
-  - '='
-  - '{'
-  - '}'
-  - \
+  - Sft+-
+  - Sft+=
+  - Sft+[
+  - Sft+]
+  - Sft+\
   - LEFT
   - DOWN
   - UP
   - RIGHT
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - CAPS
+  - '-'
+  - '='
+  - '['
+  - ']'
+  - \
   - ''
   - ''
   - HOME
@@ -100,7 +100,7 @@ layers:
   - ''
   - ''
   - ''
-  - CLCK
+  - ''
   - ''
   - ''
   - ''
