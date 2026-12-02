@@ -39,7 +39,7 @@ layers:
   - RIGHT
   - ''
   - ''
-  - ''
+  - LCTRL
   - Sft+-
   - '='
   - '['
@@ -138,11 +138,11 @@ layers:
   - ''
   - ''
   - EP TOG
-  - RGB HUD
-  - RGB HUI
-  - RGB SAD
-  - RGB SAI
-  - RGB EFF
+  - Alt+Q
+  - Alt+W
+  - ''
+  - ''
+  - ''
   - ''
   - ''
   - ''
