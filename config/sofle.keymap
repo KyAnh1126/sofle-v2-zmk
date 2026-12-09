@@ -23,52 +23,52 @@
             bindings = <&kp LG(NUMBER_6)>;
             key-positions = <25 26>;
             require-prior-idle-ms = <1>;
-            layers = <2>;
+            layers = <3>;
         };
 
         ws7 {
             bindings = <&kp LG(N7)>;
             key-positions = <26 27>;
             require-prior-idle-ms = <1>;
-            layers = <2>;
+            layers = <3>;
         };
 
         ws8 {
             bindings = <&kp LG(N8)>;
             key-positions = <27 28>;
             require-prior-idle-ms = <1>;
-            layers = <2>;
+            layers = <3>;
         };
 
         ws9 {
             bindings = <&kp LG(N9)>;
             key-positions = <28 29>;
             require-prior-idle-ms = <1>;
-            layers = <2>;
+            layers = <3>;
         };
 
         tab6 {
             bindings = <&kp LA(NUMBER_6)>;
             key-positions = <25 26>;
-            layers = <3>;
+            layers = <4>;
         };
 
         tab7 {
             bindings = <&kp LA(N7)>;
             key-positions = <26 27>;
-            layers = <3>;
+            layers = <4>;
         };
 
         tab8 {
             bindings = <&kp LA(N8)>;
             key-positions = <27 28>;
-            layers = <3>;
+            layers = <4>;
         };
 
         tab9 {
             bindings = <&kp LA(N9)>;
             key-positions = <28 29>;
-            layers = <3>;
+            layers = <4>;
         };
 
         enter {
@@ -92,18 +92,18 @@
             //               | GUI | ALT  | CTRL | LOWER|  ENTER |  | SPACE | RAISE| CTRL  | ALT   | GUI  |
 
             bindings = <
-&kp ESC    &kp N1  &kp N2  &kp N3    &kp N4    &kp N5                           &kp N6  &kp N7  &kp N8     &kp N9   &kp N0    &kp BSPC
-&kp TAB    &kp Q   &kp W   &kp E     &kp R     &kp T                            &kp Y   &kp U   &kp I      &kp O    &kp P     &kp DELETE
-&kp CLCK   &kp A   &kp S   &kp D     &kp F     &kp G                            &kp H   &kp J   &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z   &kp X   &kp C     &kp V     &kp B   &kp C_MUTE    &none      &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT
-                   &mo 4   &kp LALT  &kp LGUI  &mo 1   &kp SPACE     &kp SPACE  &mo 1   &mo 2   &mo 3      &mo 4
+&kp ESC    &kp N1  &kp N2  &kp N3    &kp N4    &kp N5                           &kp N6  &kp N7  &kp N8     &kp N9        &kp N0    &kp BSPC
+&kp TAB    &kp Q   &kp W   &kp E     &kp R     &kp T                            &kp Y   &kp U   &kp I      &kp O         &kp P     &kp DELETE
+&kp CLCK   &kp A   &kp S   &kp D     &kp F     &kp G                            &kp H   &kp J   &kp K      &kp L         &kp SEMI  &kp SQT
+&kp LSHFT  &kp Z   &kp X   &kp C     &kp V     &kp B   &kp C_MUTE    &none      &kp N   &kp M   &kp COMMA  &kp DOT       &kp FSLH  &kp RSHFT
+                   &mo 5   &kp LALT  &kp LGUI  &mo 1   &kp SPACE     &kp SPACE  &mo 2   &mo 3   &mo 4      &kp CAPSLOCK
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
 
-        code {
-            label = "code";
+        numnav {
+            label = "numnav";
 
             // TODO: Some binds are waiting for shifted keycode support.
             // ------------------------------------------------------------------------------------------------------------
@@ -114,14 +114,29 @@
             //               |     |      |      |      |        |  |       |      |       |       |      |
 
             bindings = <
-&kp GRAVE  &kp F1         &kp F2         &kp F3                &kp F4                 &kp F5                           &kp F6    &kp F7     &kp F8     &kp F9     &kp F10  &kp F11
-&none      &kp N1         &kp N2         &kp N3                &kp N4                 &kp N5                           &kp N6    &kp N7     &kp N8     &kp N9     &kp N0   &kp F12
-&none      &kp MINUS      &kp LS(EQUAL)  &kp LS(LEFT_BRACKET)  &kp LS(RIGHT_BRACKET)  &kp LS(BSLH)                     &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &none    &none
-&kp LCTRL  &kp LS(MINUS)  &kp EQUAL      &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp BACKSLASH  &none    &none    &kp HOME  &kp PG_DN  &kp PG_UP  &kp END    &none    &none
-                          &none          &none                 &none                  &none          &none    &kp RET  &none     &none      &none      &none
+&kp GRAVE  &kp F1             &kp F2            &kp F3                &kp F4     &kp F5                           &kp F6    &kp F7     &kp F8     &kp F9     &kp F10  &kp F11
+&none      &kp N1             &kp N2            &kp N3                &kp N4     &kp N5                           &kp N6    &kp N7     &kp N8     &kp N9     &kp N0   &kp F12
+&none      &kp LS(BACKSLASH)  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp MINUS  &kp LS(MINUS)                    &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &none    &none
+&kp LCTRL  &none              &none             &none                 &none      &none          &none    &none    &kp HOME  &kp PG_DN  &kp PG_UP  &kp END    &none    &none
+                              &none             &none                 &none      &none          &none    &kp RET  &none     &none      &none      &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+        };
+
+        symbol {
+            label = "symbol";
+            bindings = <
+&kp GRAVE  &kp F1             &kp F2            &kp F3                &kp F4      &kp F5                           &kp F6         &kp F7      &kp F8                 &kp F9             &kp F10        &kp F11
+&none      &kp LS(N1)         &kp LS(N2)        &kp LS(N3)            &kp LS(N4)  &kp LS(N5)                       &kp LS(N6)     &kp LS(N7)  &kp LS(N8)             &kp LS(N9)         &kp LS(N0)     &kp F12
+&none      &kp LS(BACKSLASH)  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp MINUS   &kp LS(MINUS)                    &kp LS(EQUAL)  &kp EQUAL   &kp LS(RIGHT_BRACKET)  &kp RIGHT_BRACKET  &kp BACKSLASH  &none
+&none      &none              &none             &none                 &none       &none          &none    &none    &none          &none       &none                  &none              &none          &none
+                              &none             &none                 &none       &none          &none    &kp RET  &none          &none       &none                  &none
+            >;
+
+            sensor-bindings =
+                <&inc_dec_kp C_VOL_UP C_VOL_DN>,
+                <&inc_dec_kp PG_UP PG_DN>;
         };
 
         winnav {
