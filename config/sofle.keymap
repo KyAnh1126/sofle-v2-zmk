@@ -127,11 +127,11 @@
         symbol {
             label = "symbol";
             bindings = <
-&kp GRAVE  &kp F1             &kp F2            &kp F3                &kp F4      &kp F5                           &kp F6         &kp F7      &kp F8                 &kp F9             &kp F10        &kp F11
-&none      &kp LS(N1)         &kp LS(N2)        &kp LS(N3)            &kp LS(N4)  &kp LS(N5)                       &kp LS(N6)     &kp LS(N7)  &kp LS(N8)             &kp LS(N9)         &kp LS(N0)     &kp F12
-&none      &kp LS(BACKSLASH)  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp MINUS   &kp LS(MINUS)                    &kp LS(EQUAL)  &kp EQUAL   &kp LS(RIGHT_BRACKET)  &kp RIGHT_BRACKET  &kp BACKSLASH  &none
-&none      &none              &none             &none                 &none       &none          &none    &none    &none          &none       &none                  &none              &none          &none
-                              &none             &none                 &none       &none          &none    &kp RET  &none          &none       &none                  &none
+&kp GRAVE         &kp F1             &kp F2            &kp F3                &kp F4      &kp F5                           &kp F6         &kp F7      &kp F8                 &kp F9             &kp F10        &kp F11
+&none             &kp LS(N1)         &kp LS(N2)        &kp LS(N3)            &kp LS(N4)  &kp LS(N5)                       &kp LS(N6)     &kp LS(N7)  &kp LS(N8)             &kp LS(N9)         &kp LS(N0)     &kp F12
+&none             &kp LS(BACKSLASH)  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp MINUS   &kp LS(MINUS)                    &kp LS(EQUAL)  &kp EQUAL   &kp LS(RIGHT_BRACKET)  &kp RIGHT_BRACKET  &kp BACKSLASH  &none
+&kp LEFT_CONTROL  &none              &none             &none                 &none       &none          &none    &none    &none          &none       &none                  &none              &none          &none
+                                     &none             &none                 &none       &none          &none    &kp RET  &none          &none       &none                  &none
             >;
 
             sensor-bindings =
