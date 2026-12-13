@@ -4,6 +4,10 @@
  * SPDX-License-Identifier: MIT
  */
 
+// Keep these before the ZMK headers so they override the pointing defaults.
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 900
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 24
+
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/ext_power.h>
@@ -14,6 +18,11 @@
 #define BASE 0
 #define LOWER 1
 #define RAISE 2
+
+&mmv {
+    // Short taps nudge the cursor, while holds ramp up quickly.
+    time-to-max-speed-ms = <120>;
+};
 
 / {
     combos {
