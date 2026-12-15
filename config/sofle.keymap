@@ -26,10 +26,11 @@
 };
 
 / {
-    /* Temporarily disabled while checking unintended combo activations.
     combos {
         compatible = "zmk,combos";
 
+        /* Temporarily disable GUI workspace shortcuts while testing. */
+        /*
         ws6 {
             bindings = <&kp LG(NUMBER_6)>;
             key-positions = <25 26>;
@@ -53,6 +54,7 @@
             key-positions = <28 29>;
             require-prior-idle-ms = <1>;
         };
+        */
 
         tab6 {
             bindings = <&kp LA(NUMBER_6)>;
@@ -94,7 +96,6 @@
             key-positions = <51 22>;
         };
     };
-    */
 
     keymap {
         compatible = "zmk,keymap";
