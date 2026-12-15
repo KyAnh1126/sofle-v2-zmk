@@ -26,6 +26,7 @@
 };
 
 / {
+    /* Temporarily disabled while checking unintended combo activations.
     combos {
         compatible = "zmk,combos";
 
@@ -93,6 +94,7 @@
             key-positions = <51 22>;
         };
     };
+    */
 
     keymap {
         compatible = "zmk,keymap";

@@ -1,0 +1,21 @@
+        winnav {
+            label = "winnav";
+
+            // ------------------------------------------------------------------------------------------------------------
+            // | BTCLR | BT1  | BT2  |  BT3  |  BT4  |  BT5 |                |      |      |       |      |       |       |
+            // |       | INS  | PSCR | GUI   |       |      |                | PGUP |      |   ^   |      |       |       |
+            // |       | ALT  | CTRL | SHIFT |       | CAPS |                | PGDN |   <- |   v   |  ->  |  DEL  | BKSPC |
+            // |       | UNDO | CUT  | COPY  | PASTE |      |      |  |      |      |      |       |      |       |       |
+            //                |      |       |       |      |      |  |      |      |      |       |      |
+
+            bindings = <
+&trans  &none             &none             &none             &none             &none                         &none  &none  &none  &none  &none  &none
+&none   &none             &none             &none             &none             &kp LG(T)                     &none  &none  &none  &none  &none  &none
+&none   &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp LG(N5)                    &none  &none  &none  &none  &none  &none
+&none   &none             &none             &none             &none             &none       &trans    &trans  &none  &none  &none  &none  &none  &none
+                          &none             &none             &none             &none       &none     &none   &none  &none  &none  &none
+            >;
+
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+        };
+
