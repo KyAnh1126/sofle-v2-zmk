@@ -246,3 +246,23 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+combos:
+- p: [25, 26]
+  k: Alt+6
+  l: [altnav]
+- p: [26, 27]
+  k: Alt+7
+  l: [altnav]
+- p: [27, 28]
+  k: Alt+8
+  l: [altnav]
+- p: [28, 29]
+  k: Alt+9
+  l: [altnav]
+- p: [22, 23]
+  k: ENTER
+  l: [base]
+- p: [51, 44]
+  k: Ctl+TAB
+- p: [51, 22]
+  k: Ctl+Sft+TAB
