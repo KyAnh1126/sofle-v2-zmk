@@ -376,17 +376,17 @@ path.combo {
 <text x="840" y="119" class="combo tap">ENTER</text>
 </g>
 <g class="combo combopos-1">
-<path d="M392,231 l-177,19" class="combo"/>
-<path d="M392,231 l177,-19" class="combo"/>
-<rect rx="6" ry="6" x="378" y="218" width="28" height="26" class="combo"/>
-<text x="392" y="231" class="combo tap">Ctl+TAB</text>
+<path d="M420,200 l-206,48" class="combo"/>
+<path d="M420,200 l206,-48" class="combo"/>
+<rect rx="6" ry="6" x="406" y="186" width="28" height="26" class="combo"/>
+<text x="420" y="200" class="combo tap">Ctl+TAB</text>
 </g>
 <g class="combo combopos-2">
-<path d="M504,186 l-290,63" class="combo"/>
-<path d="M504,186 l290,-63" class="combo"/>
-<rect rx="6" ry="6" x="490" y="172" width="28" height="26" class="combo"/>
-<text x="504" y="186" class="combo tap">
-<tspan x="504" dy="-0.6em">Ctl+Sft</tspan><tspan x="504" dy="1.2em">+TAB</tspan>
+<path d="M448,196 l-234,52" class="combo"/>
+<path d="M448,196 l234,-52" class="combo"/>
+<rect rx="6" ry="6" x="434" y="183" width="28" height="26" class="combo"/>
+<text x="448" y="196" class="combo tap">
+<tspan x="448" dy="-0.6em">Ctl+Sft</tspan><tspan x="448" dy="1.2em">+TAB</tspan>
 </text>
 </g>
 </g>
@@ -616,20 +616,6 @@ path.combo {
 <g transform="translate(756, 259)" class="key keypos-59">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 </g>
-<g class="combo combopos-0">
-<path d="M392,231 l-177,19" class="combo"/>
-<path d="M392,231 l177,-19" class="combo"/>
-<rect rx="6" ry="6" x="378" y="218" width="28" height="26" class="combo"/>
-<text x="392" y="231" class="combo tap">Ctl+TAB</text>
-</g>
-<g class="combo combopos-1">
-<path d="M504,186 l-290,63" class="combo"/>
-<path d="M504,186 l290,-63" class="combo"/>
-<rect rx="6" ry="6" x="490" y="172" width="28" height="26" class="combo"/>
-<text x="504" y="186" class="combo tap">
-<tspan x="504" dy="-0.6em">Ctl+Sft</tspan><tspan x="504" dy="1.2em">+TAB</tspan>
-</text>
-</g>
 </g>
 </g>
 <g transform="translate(30, 795)" class="layer-symbol">
@@ -853,20 +839,6 @@ path.combo {
 </g>
 <g transform="translate(756, 259)" class="key keypos-59">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-</g>
-<g class="combo combopos-0">
-<path d="M392,231 l-177,19" class="combo"/>
-<path d="M392,231 l177,-19" class="combo"/>
-<rect rx="6" ry="6" x="378" y="218" width="28" height="26" class="combo"/>
-<text x="392" y="231" class="combo tap">Ctl+TAB</text>
-</g>
-<g class="combo combopos-1">
-<path d="M504,186 l-290,63" class="combo"/>
-<path d="M504,186 l290,-63" class="combo"/>
-<rect rx="6" ry="6" x="490" y="172" width="28" height="26" class="combo"/>
-<text x="504" y="186" class="combo tap">
-<tspan x="504" dy="-0.6em">Ctl+Sft</tspan><tspan x="504" dy="1.2em">+TAB</tspan>
-</text>
 </g>
 </g>
 </g>
@@ -1094,20 +1066,6 @@ path.combo {
 <g class="combo combopos-3">
 <rect rx="6" ry="6" x="266" y="138" width="28" height="26" class="combo"/>
 <text x="280" y="150" class="combo tap">Alt+9</text>
-</g>
-<g class="combo combopos-4">
-<path d="M392,231 l-177,19" class="combo"/>
-<path d="M392,231 l177,-19" class="combo"/>
-<rect rx="6" ry="6" x="378" y="218" width="28" height="26" class="combo"/>
-<text x="392" y="231" class="combo tap">Ctl+TAB</text>
-</g>
-<g class="combo combopos-5">
-<path d="M504,186 l-290,63" class="combo"/>
-<path d="M504,186 l290,-63" class="combo"/>
-<rect rx="6" ry="6" x="490" y="172" width="28" height="26" class="combo"/>
-<text x="504" y="186" class="combo tap">
-<tspan x="504" dy="-0.6em">Ctl+Sft</tspan><tspan x="504" dy="1.2em">+TAB</tspan>
-</text>
 </g>
 </g>
 </g>
@@ -1371,20 +1329,6 @@ path.combo {
 <g transform="translate(756, 259)" class="key trans keypos-59">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
-</g>
-<g class="combo combopos-0">
-<path d="M392,231 l-177,19" class="combo"/>
-<path d="M392,231 l177,-19" class="combo"/>
-<rect rx="6" ry="6" x="378" y="218" width="28" height="26" class="combo"/>
-<text x="392" y="231" class="combo tap">Ctl+TAB</text>
-</g>
-<g class="combo combopos-1">
-<path d="M504,186 l-290,63" class="combo"/>
-<path d="M504,186 l290,-63" class="combo"/>
-<rect rx="6" ry="6" x="490" y="172" width="28" height="26" class="combo"/>
-<text x="504" y="186" class="combo tap">
-<tspan x="504" dy="-0.6em">Ctl+Sft</tspan><tspan x="504" dy="1.2em">+TAB</tspan>
-</text>
 </g>
 </g>
 </g>
