@@ -88,12 +88,14 @@
 
         ctrl-tab {
             bindings = <&kp LC(TAB)>;
-            key-positions = <51 44>;
+            key-positions = <51 31>;
+            layers = <0>;
         };
 
         ctrl-shift-tab {
             bindings = <&kp LC(LS(TAB))>;
-            key-positions = <51 22>;
+            key-positions = <51 32>;
+            layers = <0>;
         };
     };
 
