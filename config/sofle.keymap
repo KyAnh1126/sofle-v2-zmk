@@ -94,12 +94,14 @@
         ctrl-tab {
             bindings = <&kp LC(TAB)>;
             key-positions = <51 31>;
+            timeout-ms = <150>;
             layers = <0>;
         };
 
         ctrl-shift-tab {
             bindings = <&kp LC(LS(TAB))>;
             key-positions = <51 32>;
+            timeout-ms = <150>;
             layers = <0>;
         };
     };
