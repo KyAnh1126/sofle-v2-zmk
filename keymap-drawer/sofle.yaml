@@ -106,12 +106,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - '`'
   - Sft+`
   - \
   - Sft+\
   - '&thin_arrow'
   - '&fat_arrow'
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
