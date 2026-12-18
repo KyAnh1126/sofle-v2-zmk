@@ -154,13 +154,13 @@
             // `  !  @  #  $  %               ^  &  *  (  )  .
             // .  1  2  3  4  5               6  7  8  9  0  .
             // .  [  {  (  -  _               +  =  )  }  ]  .
-            // .  .  .  .  .  .    .    .     ~  \  |  -> => .
+            // .  .  .  .  .  .    .    .     `  ~  \  |  -> =>
 
             bindings = <
 &kp GRAVE  &kp LS(N1)        &kp LS(N2)            &kp LS(N3)  &kp LS(N4)  &kp LS(N5)                          &kp LS(N6)     &kp LS(N7)     &kp LS(N8)         &kp LS(N9)             &kp LS(N0)         &trans
 &trans     &kp N1            &kp N2                &kp N3      &kp N4      &kp N5                              &kp N6         &kp N7         &kp N8             &kp N9                 &kp N0             &trans
 &trans     &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp LS(N9)  &kp MINUS   &kp LS(MINUS)                       &kp LS(EQUAL)  &kp EQUAL      &kp LS(N0)         &kp LS(RIGHT_BRACKET)  &kp RIGHT_BRACKET  &trans
-&trans     &trans            &trans                &trans      &trans      &trans         &trans    &trans     &kp LS(GRAVE)  &kp BACKSLASH  &kp LS(BACKSLASH)  &thin_arrow            &fat_arrow         &trans
+&trans     &trans            &trans                &trans      &trans      &trans         &trans    &trans     &kp GRAVE      &kp LS(GRAVE)  &kp BACKSLASH      &kp LS(BACKSLASH)     &thin_arrow        &fat_arrow
                              &trans                &trans      &trans      &trans         &trans    &kp ENTER  &trans         &trans         &trans             &trans
             >;
         };
