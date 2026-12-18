@@ -24,7 +24,7 @@ layers:
   - I
   - O
   - P
-  - CAPS
+  - DEL
   - CLCK
   - A
   - S
@@ -60,7 +60,7 @@ layers:
   - numsym
   - LGUI
   - altnav
-  - mouse
+  - LCTRL
   numsym:
   - '`'
   - Sft+1
@@ -117,7 +117,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ENTER
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
