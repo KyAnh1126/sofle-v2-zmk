@@ -19,7 +19,7 @@
 #define BASE 0
 #define NUMSYM 1
 #define NAV 2
-#define ALTNAV 3
+#define ALT 3
 #define MOUSE 4
 #define SHIFT_SYMBOLS 5
 
@@ -103,7 +103,7 @@
             keep-mods = <ALL_MODIFIERS>;
         };
 
-        altnav_hold_tap: altnav_hold_tap {
+        alt_hold_tap: alt_hold_tap {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             bindings = <&mo>, <&kp>;
@@ -111,10 +111,10 @@
             tapping-term-ms = <HOME_ROW_HOLD_TERM_MS>;
         };
 
-        l_altnav: l_altnav {
+        l_alt: l_alt {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&altnav_hold_tap ALTNAV L>, <&kp L>;
+            bindings = <&alt_hold_tap ALT L>, <&kp L>;
             mods = <ALL_MODIFIERS>;
             keep-mods = <ALL_MODIFIERS>;
         };
@@ -154,7 +154,7 @@
             // ------------------------------------------------------------------------------------------------------------
             // |  ESC  |  1  |  2  |  3   |  4   |  5   |                   |  6   |  7    |  8    |  9   |   0   | BKSPC |
             // |  TAB  |  Q  |  W  |  E   |  R   |  T   |                   |  Y   |  U    |  I    |  O   |   P   |  DEL  |
-            // | CTRL  |  A  |S/Alt|D/Win |F/Nav |G/Sym |                   |H/Sym |  J    |K/Win |L/AltNav|  ;   |   '   |
+            // | CTRL  |  A  |S/Alt|D/Win |F/Nav |G/Sym |                   |H/Sym |  J    |K/Win |L/Alt|  ;   |   '   |
             // | SHIFT |  Z  |  X  |  C   |  V   |  B   |  MUTE  |  | CTRL  |  N   |  M    |  ,    |  .   |   /   | SHIFT |
             //               |Caps | Mouse| RCtrl| NumSym| Space |  | Space |NumSym| RCtrl | Backsp| Delete|
             // With ctrl:swapcaps, the home-row Caps key acts as Ctrl and the leftmost thumb acts as Caps Lock.
@@ -162,7 +162,7 @@
             bindings = <
 &kp ESC    &kp N1  &kp N2            &kp N3            &kp N4      &kp N5                            &kp N6      &kp N7   &kp N8              &kp N9              &kp N0    &kp BSPC
 &kp TAB    &kp Q   &kp W             &kp E             &kp R       &kp T                             &kp Y       &kp U    &kp I               &kp O               &kp P     &kp DEL
-&kp CLCK   &kp A   &hrm_left LALT S   &hrm_left LGUI D  &f_nav      &g_shift_symbols                 &h_shift_symbols  &kp J  &hrm_right RGUI K  &l_altnav  &kp SEMI  &kp SQT
+&kp CLCK   &kp A   &hrm_left LALT S   &hrm_left LGUI D  &f_nav      &g_shift_symbols                 &h_shift_symbols  &kp J  &hrm_right RGUI K  &l_alt  &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z   &kp X             &kp C             &kp V       &kp B    &kp C_MUTE    &kp RCTRL  &kp N       &kp M    &kp COMMA           &kp DOT             &kp FSLH  &kp RSHFT
                    &kp LCTRL         &mo MOUSE         &kp RCTRL   &mo NUMSYM &kp SPACE   &kp SPACE  &mo NUMSYM  &kp RCTRL &kp BSPC           &kp DEL
             >;
@@ -194,12 +194,12 @@
 &trans  &trans      &trans      &trans      &trans      &trans                           &trans        &trans        &trans      &trans         &trans      &trans
 &trans  &trans      &trans      &trans      &trans      &trans                           &kp RC(LEFT)  &kp RC(DOWN)  &kp RC(UP)  &kp RC(RIGHT)  &trans      &trans
 &trans  &trans      &trans      &trans      &trans      &trans                           &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT      &trans      &trans
-&trans  &trans      &trans      &trans      &trans      &trans      &trans    &trans     &trans        &trans        &trans      &trans         &mo ALTNAV  &trans
+&trans  &trans      &trans      &trans      &trans      &trans      &trans    &trans     &trans        &trans        &trans      &trans         &mo ALT  &trans
                     &trans      &trans      &trans      &trans      &trans    &kp ENTER  &trans        &trans        &trans      &trans
             >;
         };
 
-        altnav {
+        alt {
             // ----------------------------------------------------------------------------------------------------------------------------
             // | BTCLR  |  BT1    |  BT2    |   BT3   |   BT4   |   BT5   |                  |      |      |       |      |       |       |
             // | EXTPWR | RGB_HUD | RGB_HUI | RGB_SAD | RGB_SAI | RGB_EFF |                  |      |      |       |      |       |       |
@@ -207,7 +207,7 @@
             // |        |         |         |         |         |         | RGB_TOG | |      |      |      |       |      |       |       |
             //                    |         |         |         |         |         | |      |      |      |       |      |
 
-            label = "altnav";
+            label = "alt";
             bindings = <
 &bt BT_CLR         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2      &bt BT_SEL 3  &bt BT_SEL 4                            &none  &none  &none  &none  &none  &none
 &ext_power EP_TOG  &kp LA(N6)    &kp LA(N7)    &kp LA(N8)        &kp LA(N9)    &kp LA(N0)                             &none  &none  &none  &none  &none  &none
