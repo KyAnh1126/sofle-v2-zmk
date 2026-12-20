@@ -1,7 +1,66 @@
 layout: {zmk_keyboard: sofle}
 layers:
-  base: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', BSPC, TAB, Q, W, E, R, T, Y, U, I, O, P, DEL, CLCK, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT, Z,
-    X, C, V, B, MUTE, LCTRL, N, M, ',', ., /, RSHFT, mouse, LALT, LGUI, nav, SPACE, SPACE, numsym, LGUI, altnav, LCTRL]
+  base:
+  - ESC
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - BSPC
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - DEL
+  - CLCK
+  - A
+  - {t: S, h: LALT}
+  - {t: D, h: LGUI}
+  - {t: F, h: nav, s: F}
+  - G
+  - H
+  - J
+  - {t: K, h: RGUI}
+  - {t: L, h: LALT}
+  - ;
+  - ''''
+  - LSHFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - MUTE
+  - RCTRL
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - RSHFT
+  - LCTRL
+  - mouse
+  - RCTRL
+  - numsym
+  - SPACE
+  - SPACE
+  - numsym
+  - RCTRL
+  - BSPC
+  - DEL
   numsym:
   - '`'
   - Sft+1
@@ -56,10 +115,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - ENTER
+  - ENTER
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -92,7 +151,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - LEFT
   - DOWN
@@ -112,12 +171,12 @@ layers:
   - Ctl+DOWN
   - Ctl+UP
   - Ctl+RIGHT
+  - altnav
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - ENTER
   - {t: ▽, type: trans}
@@ -153,7 +212,7 @@ layers:
   - Alt+1
   - Alt+2
   - Alt+3
-  - Alt+4
+  - {t: Alt+4, type: held}
   - Alt+5
   - ''
   - ''
@@ -173,17 +232,17 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - ''
   mouse:
   - {t: ▽, type: trans}
@@ -236,8 +295,8 @@ layers:
   - '&msc SCRL_RIGHT'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
