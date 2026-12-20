@@ -34,7 +34,7 @@ layers:
   - {t: H, h: shift_symbols, s: H}
   - J
   - {t: K, h: RGUI}
-  - {t: L, h: altnav, s: L}
+  - {t: L, h: alt, s: L}
   - ;
   - ''''
   - LSHFT
@@ -171,7 +171,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - altnav
+  - alt
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -183,7 +183,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  altnav:
+  alt:
   - BT CLR
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}

@@ -274,8 +274,8 @@ path.combo {
 <g transform="translate(756, 147)" class="key keypos-33">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">L</text>
-<a href="#altnav">
-<text x="0" y="24" class="key hold layer-activator">altnav</text>
+<a href="#alt">
+<text x="0" y="24" class="key hold layer-activator">alt</text>
 </a><text x="0" y="-24" class="key shifted">L</text>
 </g>
 <g transform="translate(812, 175)" class="key keypos-34">
@@ -839,8 +839,8 @@ path.combo {
 </g>
 <g transform="translate(812, 231)" class="key keypos-48">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#altnav">
-<text x="0" y="0" class="key tap layer-activator">altnav</text>
+<a href="#alt">
+<text x="0" y="0" class="key tap layer-activator">alt</text>
 </a></g>
 <g transform="translate(868, 231)" class="key trans keypos-49">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -888,8 +888,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1193)" class="layer-altnav">
-<text x="0" y="28" class="label" id="altnav">altnav:</text>
+<g transform="translate(30, 1193)" class="layer-alt">
+<text x="0" y="28" class="label" id="alt">alt:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 63)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
