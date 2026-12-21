@@ -179,8 +179,8 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - ENTER
-  - ESC
   - TAB
+  - ESC
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   altnav:
