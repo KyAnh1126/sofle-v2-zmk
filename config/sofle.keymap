@@ -105,9 +105,9 @@
             slow-release;
         };
 
-        right_ctrl { // Semicolon + apostrophe
+        right_ctrl { // J + L
             bindings = <&kp RCTRL>;
-            key-positions = <34 35>;
+            key-positions = <31 33>;
             layers = <BASE>;
             timeout-ms = <HOME_ROW_COMBO_TIMEOUT_MS>;
             slow-release;
