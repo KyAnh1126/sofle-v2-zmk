@@ -180,7 +180,7 @@ layers:
   - {t: ▽, type: trans}
   - ENTER
   - ESC
-  - {t: ▽, type: trans}
+  - TAB
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   altnav:
