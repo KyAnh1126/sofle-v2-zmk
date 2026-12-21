@@ -248,6 +248,18 @@ layers:
   - {t: ▽, type: trans}
   fnsym:
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - F1
   - F2
   - F3
@@ -262,8 +274,8 @@ layers:
   - {t: ▽, type: trans}
   - Sft+1
   - Sft+2
-  - Sft+3
-  - Sft+4
+  - {t: Sft+3, type: held}
+  - {t: Sft+4, type: held}
   - Sft+5
   - Sft+6
   - Sft+7
@@ -271,18 +283,6 @@ layers:
   - Sft+9
   - Sft+0
   - F12
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -381,7 +381,7 @@ combos:
 - p: [31, 32]
   k: fnsym
   l: [base]
-- p: [34, 35]
+- p: [31, 33]
   k: RCTRL
   l: [base]
 - p: [22, 23]
