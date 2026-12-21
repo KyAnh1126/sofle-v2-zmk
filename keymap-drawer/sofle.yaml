@@ -247,6 +247,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
+- p: [26, 27]
+  k: LALT
+  l: [base]
+- p: [32, 33]
+  k: altnav
+  l: [base]
 - p: [22, 23]
   k: ENTER
   l: [base]

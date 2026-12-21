@@ -372,6 +372,15 @@ path.combo {
 <text x="0" y="0" class="key tap">LCTRL</text>
 </g>
 <g class="combo combopos-0">
+<rect rx="6" ry="6" x="154" y="130" width="28" height="26" class="combo"/>
+<text x="168" y="144" class="combo tap">LALT</text>
+</g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="714" y="130" width="28" height="26" class="combo"/>
+<a href="#altnav">
+<text x="728" y="144" class="combo tap layer-activator">altnav</text>
+</a></g>
+<g class="combo combopos-2">
 <rect rx="6" ry="6" x="826" y="106" width="28" height="26" class="combo"/>
 <text x="840" y="119" class="combo tap">ENTER</text>
 </g>
