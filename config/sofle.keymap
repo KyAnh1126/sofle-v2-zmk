@@ -18,7 +18,8 @@
 
 #define BASE 0
 #define NUMSYM 1
-#define NAVFUNC 2
+#define NAV 2
+#define FNSYM 5
 #define HOME_ROW_COMBO_TIMEOUT_MS 50
 
 &mmv {
@@ -88,6 +89,22 @@
             slow-release;
         };
 
+        left_fnsym { // D + F
+            bindings = <&mo FNSYM>;
+            key-positions = <27 28>;
+            layers = <BASE>;
+            timeout-ms = <HOME_ROW_COMBO_TIMEOUT_MS>;
+            slow-release;
+        };
+
+        right_fnsym { // J + K
+            bindings = <&mo FNSYM>;
+            key-positions = <31 32>;
+            layers = <BASE>;
+            timeout-ms = <HOME_ROW_COMBO_TIMEOUT_MS>;
+            slow-release;
+        };
+
         enter {
             bindings = <&kp ENTER>;
             key-positions = <22 23>;
@@ -116,7 +133,7 @@
 &kp TAB    &kp Q   &kp W   &kp E     &kp R     &kp T                             &kp Y       &kp U     &kp I      &kp O      &kp P     &kp DEL
 &kp CLCK   &kp A   &kp S   &kp D     &kp F     &kp G                             &kp H       &kp J     &kp K      &kp L      &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z   &kp X   &kp C     &kp V     &kp B    &kp C_MUTE    &kp LCTRL  &kp N       &kp M     &kp COMMA  &kp DOT    &kp FSLH  &kp RSHFT
-                   &mo 4   &kp LALT  &kp LGUI  &mo NAVFUNC &kp SPACE  &kp SPACE  &mo NUMSYM  &kp LGUI  &mo 3      &kp LCTRL
+                   &mo 4   &kp LALT  &kp LGUI  &mo NAV  &kp SPACE     &kp SPACE  &mo NUMSYM  &kp LGUI  &mo 3      &kp LCTRL
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -125,13 +142,12 @@
         numsym {
             label = "numsym";
 
-            // `  !  @  #  $  %               ^  &  *  (  )  .
             // .  1  2  3  4  5               6  7  8  9  0  .
             // .  [  {  (  -  _               +  =  )  }  ]  .
             // .  .  .  .  .  .    .    .     `  ~  \  |  -> =>
 
             bindings = <
-&kp GRAVE         &kp LS(N1)        &kp LS(N2)            &kp LS(N3)  &kp LS(N4)  &kp LS(N5)                       &kp LS(N6)     &kp LS(N7)     &kp LS(N8)     &kp LS(N9)             &kp LS(N0)         &trans
+&trans            &trans            &trans                &trans      &trans      &trans                           &trans         &trans         &trans         &trans                 &trans             &trans
 &trans            &kp N1            &kp N2                &kp N3      &kp N4      &kp N5                           &kp N6         &kp N7         &kp N8         &kp N9                 &kp N0             &trans
 &trans            &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)  &kp LS(N9)  &kp MINUS   &kp LS(MINUS)                    &kp LS(EQUAL)  &kp EQUAL      &kp LS(N0)     &kp LS(RIGHT_BRACKET)  &kp RIGHT_BRACKET  &trans
 &kp LEFT_CONTROL  &trans            &trans                &trans      &trans      &trans         &trans    &trans  &kp GRAVE      &kp LS(GRAVE)  &kp BACKSLASH  &kp LS(BACKSLASH)      &thin_arrow        &fat_arrow
@@ -139,11 +155,11 @@
             >;
         };
 
-        navfunc {
-            label = "navfunc";
+        nav {
+            label = "nav";
             bindings = <
-&trans  &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                           &kp F6        &kp F7        &kp F8      &kp F9         &kp F10     &kp F11
-&trans  &kp N1      &kp N2      &kp N3      &kp N4      &kp N5                           &kp N6        &kp N7        &kp N8      &kp N9         &kp N0      &kp F12
+&trans  &trans      &trans      &trans      &trans      &trans                           &trans        &trans        &trans      &trans         &trans      &trans
+&trans  &kp N1      &kp N2      &kp N3      &kp N4      &kp N5                           &kp N6        &kp N7        &kp N8      &kp N9         &kp N0      &trans
 &trans  &trans      &trans      &trans      &trans      &trans                           &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT      &trans      &trans
 &trans  &trans      &trans      &trans      &trans      &trans      &trans    &trans     &kp GRAVE     &kp LS(GRAVE) &kp BACKSLASH &kp LS(BACKSLASH) &thin_arrow &fat_arrow
                     &trans      &trans      &trans      &trans      &trans    &kp ENTER  &trans        &trans        &trans      &trans
@@ -178,6 +194,17 @@
             >;
 
             label = "mouse";
+        };
+
+        fnsym {
+            label = "fnsym";
+            bindings = <
+&trans  &kp F1      &kp F2      &kp F3      &kp F4      &kp F5                        &kp F6      &kp F7      &kp F8      &kp F9      &kp F10     &kp F11
+&trans  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)                    &kp LS(N6)  &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &kp LS(N0)  &kp F12
+&trans  &trans      &trans      &trans      &trans      &trans                        &trans      &trans      &trans      &trans      &trans      &trans
+&trans  &trans      &trans      &trans      &trans      &trans      &trans  &trans    &trans      &trans      &trans      &trans      &trans      &trans
+                    &trans      &trans      &trans      &trans      &trans  &trans    &trans      &trans      &trans      &trans
+            >;
         };
     };
 };
