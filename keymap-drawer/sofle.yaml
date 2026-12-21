@@ -179,7 +179,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - ENTER
-  - {t: ▽, type: trans}
+  - ESC
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
