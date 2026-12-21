@@ -23,6 +23,7 @@
 #define MOUSE 4
 #define SHIFT_SYMBOLS 5
 
+#define NAV_TAPPING_TERM_MS 130
 #define LAYER_TAPPING_TERM_MS 150
 #define HOME_ROW_HOLD_TERM_MS 150
 #define HRM_PRIOR_IDLE_MS 125
@@ -79,10 +80,18 @@
             tapping-term-ms = <LAYER_TAPPING_TERM_MS>;
         };
 
+        nav_hold_tap: nav_hold_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            bindings = <&mo>, <&kp>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <NAV_TAPPING_TERM_MS>;
+        };
+
         f_nav: f_nav {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&layer_hold_tap NAV F>, <&kp F>;
+            bindings = <&nav_hold_tap NAV F>, <&kp F>;
             mods = <ALL_MODIFIERS>;
             keep-mods = <ALL_MODIFIERS>;
         };
