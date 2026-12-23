@@ -20,6 +20,7 @@
 #define NAV 2
 #define FNSYM 5
 #define HARDWARE 6
+#define FIEVEL 7
 #define HOME_ROW_COMBO_TIMEOUT_MS 50
 
 &mmv {
@@ -30,6 +31,15 @@
 
 / {
     behaviors {
+        fievel_hold: fievel_hold {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            bindings = <&macro_press &mo FIEVEL &kp F3>,
+                       <&macro_pause_for_release>,
+                       <&macro_release &kp F3 &mo FIEVEL>;
+        };
+
         alt_j_tab: alt_j_tab {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
@@ -119,14 +129,6 @@
             slow-release;
         };
 
-        right_ctrl { // J + L
-            bindings = <&kp RCTRL>;
-            key-positions = <31 33>;
-            layers = <BASE>;
-            timeout-ms = <HOME_ROW_COMBO_TIMEOUT_MS>;
-            slow-release;
-        };
-
         enter {
             bindings = <&kp ENTER>;
             key-positions = <22 23>;
@@ -148,14 +150,14 @@
             // |  TAB  |  Q  |  W  |  E   |  R   |  T   |                   |  Y   |  U    |  I    |  O   |   P   | CAPS  |
             // |  CAPS |  A  |  S  |  D   |  F   |  G   |                   |  H   |  J    |  K    |  L   |   ;   |   '   |
             // | SHIFT |  Z  |  X  |  C   |  V   |  B   |  MUTE  |  | CTRL  |  N   |  M    |  ,    |  .   |   /   | SHIFT |
-            //               |Mouse| ALT  | GUI  | Nav  | SPACE  |  | SPACE |NumSym| GUI   |AltNav | Hardware |
+            //               |Mouse| ALT  | GUI  | Nav  | Fievel |  | SPACE |NumSym| GUI   |AltNav | Hardware |
 
             bindings = <
 &kp ESC    &kp N1  &kp N2  &kp N3    &kp N4    &kp N5                            &kp N6      &kp N7    &kp N8     &kp N9     &kp N0    &kp BSPC
 &kp TAB    &kp Q   &kp W   &kp E     &kp R     &kp T                             &kp Y       &kp U     &kp I      &kp O      &kp P     &kp DEL
 &kp CLCK   &kp A   &kp S   &kp D     &kp F     &kp G                             &kp H       &alt_j_tab &alt_k_tab &kp L     &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z   &kp X   &kp C     &kp V     &kp B    &kp C_MUTE    &kp LCTRL  &kp N       &kp M     &kp COMMA  &kp DOT    &kp FSLH  &kp RSHFT
-                   &mo 4   &kp LALT  &kp LGUI  &mo NAV  &kp SPACE     &kp SPACE  &mo NUMSYM  &kp LGUI  &mo 3      &mo HARDWARE
+                   &mo 4   &kp LALT  &kp LGUI  &mo NAV  &fievel_hold  &kp SPACE  &mo NUMSYM  &kp LGUI  &mo 3      &mo HARDWARE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -233,6 +235,18 @@
 &none              &none         &none         &none         &none         &none                     &none  &none  &none  &none  &none  &none
 &none              &none         &none         &none         &none         &none         &none  &none  &none  &none  &none  &none  &none  &none
                                  &none         &none         &none         &none         &none  &none  &none  &none  &none  &none
+            >;
+        };
+
+        fievel {
+            label = "fievel";
+            // Send Fievel's controls as plain keys while its activation key is held.
+            bindings = <
+&trans     &trans  &trans  &trans  &trans  &trans                      &trans &trans &trans     &trans  &trans    &trans
+&trans     &kp Q   &trans  &trans  &trans  &trans                      &trans &trans &kp I      &kp O   &trans    &trans
+&trans     &kp A   &kp S   &trans  &trans  &trans                      &kp H  &kp J  &kp K      &kp L   &trans    &trans
+&kp LSHFT  &kp Z   &trans  &trans  &trans  &trans  &trans  &trans      &kp N  &kp M  &kp COMMA  &kp DOT &trans    &kp RSHFT
+                   &trans  &trans  &trans  &trans  &trans  &kp SPACE  &trans &trans &trans     &trans
             >;
         };
     };
