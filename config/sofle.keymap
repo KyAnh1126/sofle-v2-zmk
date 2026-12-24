@@ -129,6 +129,13 @@
             slow-release;
         };
 
+        left_space { // F + G
+            bindings = <&kp SPACE>;
+            key-positions = <28 29>;
+            layers = <BASE>;
+            timeout-ms = <HOME_ROW_COMBO_TIMEOUT_MS>;
+        };
+
         enter {
             bindings = <&kp ENTER>;
             key-positions = <22 23>;
